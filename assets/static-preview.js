@@ -1,6 +1,6 @@
 'use strict';
 (() => {
- const base = document.querySelector('meta[name="preview-base"]')?.content || '/fecae-redesign/';
+ const base = document.querySelector('meta[name="preview-base"]')?.content || '/fecae-redesign-preview/';
  const nav = document.querySelector('.main-navigation');
  const panel = nav?.querySelector('.wp-block-navigation__responsive-container');
  const open = nav?.querySelector('.wp-block-navigation__responsive-container-open');

@@ -111,7 +111,7 @@ h3 { font-size:1.5rem; line-height:1.2; }
 .category-links a:hover { background:var(--fecae-ink); color:#fff; }
 .journal-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.5rem; list-style:none; padding:0; }
 .article-card { height:100%; padding:1.5rem; border:1px solid var(--fecae-line); border-radius:24px; background:#fff; display:flex; flex-direction:column; }
-.article-card::before { content:""; display:block; height:150px; border-radius:14px; background:#f0ebf6 url("/fecae-redesign/assets/64babef409addc6662.svg") center/cover no-repeat; margin-bottom:1.5rem; }
+.article-card::before { content:""; display:block; height:150px; border-radius:14px; background:#f0ebf6 url("/fecae-redesign-preview/assets/64babef409addc6662.svg") center/cover no-repeat; margin-bottom:1.5rem; }
 .journal-grid > :nth-child(3n+2) .article-card::before { background-color:#fff0df; background-blend-mode:multiply; }
 .article-card h2 { font-size:1.6rem; margin-top:.75rem; }
 .article-card .wp-block-post-date { color:var(--fecae-muted); font-size:.875rem; }
@@ -196,8 +196,8 @@ h3 { font-size:1.5rem; line-height:1.2; }
 .intro-section .small-note { color:var(--fecae-ink); }
 @media (max-width:480px) { .footer-heading { font-size:2rem; max-width:none; } }
 
-.journal-grid .category-children .article-card::before { background-image:url("/fecae-redesign/assets/a5e530643a48f4f514.svg"); }
-.journal-grid .category-calm .article-card::before { background-image:url("/fecae-redesign/assets/c35a6e10962ae92311.svg"); }
+.journal-grid .category-children .article-card::before { background-image:url("/fecae-redesign-preview/assets/a5e530643a48f4f514.svg"); }
+.journal-grid .category-calm .article-card::before { background-image:url("/fecae-redesign-preview/assets/c35a6e10962ae92311.svg"); }
 
 /* CR06: proposal connection panel and contextual page utility. */
 .connect-section { padding:3rem 1.25rem; background:#faf7f0; }
