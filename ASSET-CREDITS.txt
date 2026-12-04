@@ -8,6 +8,6 @@
 - programme-spring-2026.png: https://static.wixstatic.com/media/96afe3_afa61b3a673e46eeba6e8c21391212c8~mv2.png
 - programme-winter-2026.jpg: https://static.wixstatic.com/media/96afe3_442e66753bb54a49b3010b96dad75de6~mv2.jpg
 
-The programme flyers retain their original FECAE/Circle of Security/Triple P credits and third-party rights. They are used only in this private concept following the user's explicit reuse-permission confirmation. They are not relicensed as GPL artwork. Verify programme/publisher rights before any external publication. Book covers, third-party mindfulness artwork, stock staff portraits and comment avatars are not imported.
+The programme flyers retain their original FECAE/Circle of Security/Triple P credits and third-party rights. They are used in this independent concept following the user's explicit reuse-permission confirmation and subsequent approval of a public static preview. They are not relicensed as GPL artwork. Third-party programme/publisher rights remain with their respective owners. Book covers, third-party mindfulness artwork, stock staff portraits and comment avatars are not imported.
 
 - play-garden.svg and calm-garden.svg are additional original geometric illustrations for the learning library, released with the theme under GPL-2.0-or-later. They do not reproduce publisher book artwork or the Big Life Journal poster.
